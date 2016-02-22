@@ -15,11 +15,9 @@ _**Files**_
 * **Enums** - `AnEnum.ts` (Pascal case name)
 * **Interfaces** - `ISomething.ts` ('I' prefix + Pascal case name)
 
-_**Folders**_
-All folders must be named according to Pascal case naming convention (excl. `ng_app` and _major components_)
+_**Folders**_ - All folders must be named according to Pascal case naming convention (excl. `ng_app` and _major components_)
 
-_**Selectors**_
-Separated by slash (eg. _custom-sel_ - `<custom-sel></custom-sel>` or `<p custom-sel></p>`). If a directive selector, then it must have '_-drv_' postfix. If a component selector, then it must have '_-cmp_' postfix. Note that _major components_ are exclusion when it comes to prefixing with '-cmp'.
+_**Selectors**_ - Separated by slash (eg. _custom-sel_ - `<custom-sel></custom-sel>` or `<p custom-sel></p>`). If a directive selector, then it must have '_-drv_' postfix. If a component selector, then it must have '_-cmp_' postfix. Note that _major components_ are exclusion when it comes to prefixing with '-cmp'.
 
 ### 2. Folder Structure
 
@@ -71,3 +69,12 @@ someComponent.cmp
 ├── some-component.html
 └── someComponent.cmp.ts
 ```
+
+
+_**Other**_
+
+* All directives (`@Component` and `@Directive`) must be in `directives` folder in their respective scope.
+* All services must be in `services` folder in their respective scope.
+* All enumerations must be in `enums` folder in their respective scope.
+* All interfaces must be in `contracts` folder in their respective scope.
+* All validators must be in `validators` folder in their respective scope.

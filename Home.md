@@ -3,7 +3,7 @@
 ***
 
 In this wiki you will be able to check some of the project specifications like architecture, naming conventions, etc.
-Currently it is divided by three parts:
+Currently, it is divided by three parts:
 
 * [Web Client (Angular 2)](https://github.com/hAWKdv/.MD/wiki/Web-Client)
 * [Desktop Client (Electron)](https://github.com/hAWKdv/.MD/wiki/Desktop-Client) _not implemented_

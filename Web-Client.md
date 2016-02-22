@@ -28,3 +28,8 @@ public
     ├── services
     └── boot.ts
 ```
+* **assets** - All assets used in the client like images, styles (main ones), fonts, etc.
+* **ng_app** - Angular 2 application.
+* **app** - Folder of the main component of the Ng2 app.
+* **components** - Holds all major components of the application. Each single component (eg. `sidebar`) can contain its own directives (they can be either `@Component` or `@Directive`), services, etc.
+* **directives** - 

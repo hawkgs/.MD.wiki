@@ -34,5 +34,9 @@ public
 * **ng_app** - Angular 2 application.
 * **app** - Folder of the main component of the Ng2 app.
 * **components** - Holds all _major components_ of the application. Each single component (eg. `sidebar`) can contain its own directives (they can be either `@Component` or `@Directive`), services, etc.
-* **directives** - Global directives for the application (a.k.a. `app`'s directives)
-* **services** - Global services for the application (a.k.a. `app`'s services)
+* **directives** - Global directives for the application (a.k.a. `app`'s directives).
+* **services** - Global services for the application (a.k.a. `app`'s services).
+* **boot.ts** - Ng2 boot file.
+
+**Major Components**
+As we already mentioned all _major components_ are located at `ng_app/components`.

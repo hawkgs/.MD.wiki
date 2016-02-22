@@ -7,9 +7,9 @@ The web client of the application is developed with Angular 2.
 
 ### 1. Naming Conventions
 
-**Components** - `nameOfComponent.cmp.ts` (Camel case name + dot + 'cmp' postfix + file extension)
-**Directives** - `nameOfDirective.drv.ts` (Camel case name + dot + 'drv' postfix + file extension)
-**Component template and styles** - If `nameOfComponent.cmp.ts`, then `nameOfComponent.html` and `nameOfComponent.css`
+* **Components** - `nameOfComponent.cmp.ts` (Camel case name + dot + 'cmp' postfix + file extension)
+* **Directives** - `nameOfDirective.drv.ts` (Camel case name + dot + 'drv' postfix + file extension)
+* **Component template and styles** - If `nameOfComponent.cmp.ts`, then `nameOfComponent.html` and `nameOfComponent.css`
 
 ### 2. Folder Structure
 

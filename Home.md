@@ -1,6 +1,4 @@
-### Welcome to the .MD wiki!
-
-***
+## Welcome to the .MD wiki!
 
 In this wiki you will be able to check some of the project specifications like architecture, naming conventions, etc.
 Currently, it is divided by three parts:

@@ -8,6 +8,7 @@ The web client of the application is developed with Angular 2.
 ### 1. Folder Structure
 
 **General Overview**
+
 This is the general overview of the web client folder structure
 ```
 public
@@ -32,5 +33,6 @@ public
 * **assets** - All assets used in the client like images, styles (main ones), fonts, etc.
 * **ng_app** - Angular 2 application.
 * **app** - Folder of the main component of the Ng2 app.
-* **components** - Holds all major components of the application. Each single component (eg. `sidebar`) can contain its own directives (they can be either `@Component` or `@Directive`), services, etc.
-* **directives** - 
+* **components** - Holds all _major components_ of the application. Each single component (eg. `sidebar`) can contain its own directives (they can be either `@Component` or `@Directive`), services, etc.
+* **directives** - Global directives for the application (a.k.a. `app`'s directives)
+* **services** - Global services for the application (a.k.a. `app`'s services)

@@ -1,11 +1,12 @@
 The web client of the application is developed on Angular 2. All described conventions and practices below are project-specific and do not pretend for correctness.
 
-### Contents
-Folder Architecture
-Naming Conventions
+## Contents
+1. Folder Structure
+2. Naming Conventions
 
-### Folder Architecture
+### 1. Folder Structure
 
+This is the general overview of the web client folder structure
 ```
 public
 ├── assets

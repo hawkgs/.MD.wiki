@@ -17,6 +17,11 @@ public
     │   ├── app.cmp.ts
     │   └── app.html
     ├── components
+    │   ├── header
+    │   ├── md_editor
+    │   ├── profile
+    │   ├── sidebar
+    │   └── windows
     ├── directives
     ├── services
     └── boot.ts

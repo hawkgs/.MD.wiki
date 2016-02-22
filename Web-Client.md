@@ -7,9 +7,13 @@ The web client of the application is developed with Angular 2.
 
 ### 1. Naming Conventions
 
-* **Components** - `nameOfComponent.cmp.ts` (Camel case name + dot + 'cmp' postfix + file extension)
-* **Directives** - `nameOfDirective.drv.ts` (Camel case name + dot + 'drv' postfix + file extension)
+* **Components** - `nameOfComponent.cmp.ts` (Camel case name + dot + 'cmp' postfix)
+* **Directives** - `nameOfDirective.drv.ts` (Camel case name + dot + 'drv' postfix)
 * **Component template and styles** - If `nameOfComponent.cmp.ts`, then `nameOfComponent.html` and `nameOfComponent.css`
+* **Services** - `SomeService.ts` (Pascal case name)
+* **Enums** - `AnEnum.ts` (Pascal case name)
+* **Interfaces** - `ISomething.ts` ('I' prefix + Pascal case name)
+* **Folders** - All folders must be named according to Pascal case naming convention (excl. `ng_app` and _major components_)
 
 ### 2. Folder Structure
 

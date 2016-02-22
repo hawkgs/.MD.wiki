@@ -15,7 +15,11 @@ _**Files**_
 * **Enums** - `AnEnum.ts` (Pascal case name)
 * **Interfaces** - `ISomething.ts` ('I' prefix + Pascal case name)
 
-_**Folders**_ - All folders must be named according to Pascal case naming convention (excl. `ng_app` and _major components_)
+_**Folders**_
+All folders must be named according to Pascal case naming convention (excl. `ng_app` and _major components_)
+
+_**Selectors**_
+Separated by slash (eg. _custom-sel_ - `<custom-sel></custom-sel>` or `<p custom-sel></p>`). If a directive selector, then it must have '_-drv_' postfix. If a component selector, then it must have '_-cmp_' postfix. Note that _major components_ are exclusion when it comes to prefixing with '-cmp'.
 
 ### 2. Folder Structure
 

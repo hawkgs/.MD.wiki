@@ -1,1 +1,1 @@
-Soon
+> The desktop version of the application is still not under development.

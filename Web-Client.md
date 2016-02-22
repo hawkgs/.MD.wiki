@@ -9,7 +9,7 @@ The web client of the application is developed with Angular 2.
 
 This is the general overview of the web client folder structure
 ```
-public
+public - _asdasd_
 ├── assets
 │   ├── css
 │   ├── img

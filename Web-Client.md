@@ -7,7 +7,7 @@ The web client of the application is developed with Angular 2.
 
 ### 1. Folder Structure
 
-### General Overview
+**General Overview**
 This is the general overview of the web client folder structure
 ```
 public

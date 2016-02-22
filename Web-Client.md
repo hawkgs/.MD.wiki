@@ -2,3 +2,22 @@ The web client of the application is developed on Angular 2. All described conve
 
 ### Contents
 Folder Architecture
+Naming Conventions
+
+### Folder Architecture
+
+```
+public
+├── assets
+│   ├── css
+│   ├── img
+│   └── fonts
+└── ng_app
+    ├── app
+    │   ├── app.cmp.ts
+    │   └── app.html
+    ├── components
+    ├── directives
+    ├── services
+    └── boot.ts
+```

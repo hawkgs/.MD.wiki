@@ -74,7 +74,7 @@ someComponent.cmp
 _**Other**_
 
 * All directives (`@Component` and `@Directive`) must be in `directives` folder in their respective scope.
-* All services must be in `services` folder in their respective scope.
-* All enumerations must be in `enums` folder in their respective scope.
-* All interfaces must be in `contracts` folder in their respective scope.
-* All validators must be in `validators` folder in their respective scope.
+* All services must be in `services` folder within their respective scope.
+* All enumerations must be in `enums` folder within their respective scope.
+* All interfaces must be in `contracts` folder within their respective scope.
+* All validators must be in `validators` folder within their respective scope.

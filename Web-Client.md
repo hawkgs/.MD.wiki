@@ -2,10 +2,11 @@ The web client of the application is developed with Angular 2.
 > All described conventions and practices below are project-specific and do not pretend for correctness.
 
 ## Contents
-1. Folder Structure
-2. Naming Conventions
+1. Naming Conventions
+2. Folder Structure
 
-### 1. Folder Structure
+
+### 2. Folder Structure
 
 **General Overview**
 

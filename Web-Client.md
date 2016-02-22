@@ -1,4 +1,5 @@
-The web client of the application is developed on Angular 2. All described conventions and practices below are project-specific and do not pretend for correctness.
+The web client of the application is developed with Angular 2.
+> All described conventions and practices below are project-specific and do not pretend for correctness.
 
 ## Contents
 1. Folder Structure

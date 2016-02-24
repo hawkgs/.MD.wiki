@@ -55,7 +55,7 @@ public
 
 _**Major Components**_
 
-As we already mentioned all major components are located at `ng_app/components` (Note: In some cases a major component can contain another major component - eg. `md_editor`). Folders of these components are named according to Snake case convention (with underscores). Each of major component can contain its own `directives` and/or `services` folder(s). All major components templates and styles are in separated files, named according to the name of that component. Note that "_major component_" is not a specialized Ng2 type of component. It is a name used in the context of this project only.
+As we already mentioned all major components are located at `ng_app/components` (Note: In some cases a major component can contain another major component - eg. `md_editor`). Folders of these components are named according to Snake case convention (with underscores). Each major component can contain its own `directives` and/or `services` folder(s). All major components templates and styles are in separated files, named according to the name of that component. Note that "_major component_" is not a specialized Ng2 type of a component. It is a name used in the context of this project only.
 
 
 _**Components**_
